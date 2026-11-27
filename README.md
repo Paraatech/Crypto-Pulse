@@ -76,3 +76,4 @@ B.Tech Computer Science and Engineering
 ---
 
 Developed using Kotlin and Android Studio.
+[![Download APK](https://img.shields.io/badge/Download-APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Paraatech/Crypto-Pulse/releases/latest)
