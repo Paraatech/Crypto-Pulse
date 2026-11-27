@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#818CF8</color>
+    <color name="primary_dark">#6366F1</color>
+    <color name="primary_light">#A5B4FC</color>
+    <color name="accent">#8B9BFF</color>
+    <color name="accent_bright">#B7C0FF</color>
+    
+    <!-- Semantic Colors -->
+    <color name="positive">#43D6A0</color>
+    <color name="positive_light">#263F4650</color>
+    <color name="negative">#FF7889</color>
+    <color name="negative_light">#3FFF7889</color>
+    
+    <!-- Neutral Colors -->
+    <color name="background">#0B1020</color>
+    <color name="surface">#18213A</color>
+    <color name="surface_secondary">#202B46</color>
+    <color name="glass_border">#55FFFFFF</color>
+    <color name="text_primary">#F4F6FF</color>
+    <color name="text_secondary">#A4AEC8</color>
+    <color name="text_tertiary">#73809F</color>
+    <color name="divider">#26324D</color>
+    <color name="border">#35415F</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="background_dark">#0B1020</color>
+    <color name="surface_dark">#18213A</color>
+    <color name="surface_secondary_dark">#202B46</color>
+    <color name="text_primary_dark">#F8FAFC</color>
+    <color name="text_secondary_dark">#CBD5E1</color>
+    <color name="text_tertiary_dark">#94A3B8</color>
+</resources>
